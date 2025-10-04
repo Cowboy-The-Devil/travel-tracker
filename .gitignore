@@ -1,0 +1,21 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional build output
+dist/
+build/
+
+# Flutter-specific (if this is a Flutter app)
+.flutter-plugins
+.packages
+.idea/
